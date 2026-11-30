@@ -1,9 +1,10 @@
 # ichava/icon-sets-bootstrap
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-bootstrap)](https://packagist.org/packages/ichava/icon-sets-bootstrap)
 [![Tests](https://github.com/ichava/icon-sets-bootstrap/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-bootstrap/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-bootstrap/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-bootstrap/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-bootstrap` is not on Packagist, and installs come from the GitHub tags.
 
 > Bootstrap Icons for the Ichava Laravel icon ecosystem: 2,078 SVGs, flat, vendored from `bootstrap-icons` 1.13.2.
 
